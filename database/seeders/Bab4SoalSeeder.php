@@ -1,0 +1,238 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class Bab4SoalSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $materiId = 4;
+        $now = now();
+
+        DB::table('soals')->where('materi_id', $materiId)->delete();
+
+        $soals = [
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'A',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Ketika Jepang mulai terdesak oleh serangan Sekutu, pihak Jepang menjanjikan kemerdekaan kepada Indonesia serta mengizinkan pengibaran bendera Merah Putih. Alasan utama Jepang melakukan kebijakan tersebut adalah...',
+                'opsi_a'        => 'Jepang tidak ingin Indonesia kembali dijajah oleh bangsa Eropa',
+                'opsi_b'        => 'Jepang ingin menyerahkan seluruh persenjataan militernya kepada rakyat',
+                'opsi_c'        => 'Jepang ingin mendapatkan dukungan bangsa Indonesia dalam menghadapi Sekutu',
+                'opsi_d'        => 'Jepang telah diperintahkan oleh Sekutu untuk memerdekakan wilayah jajahannya',
+                'kunci_jawaban' => 'C',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'A',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Kekalahan Jepang di beberapa wilayah Indonesia menjelang akhir Perang Dunia II—seperti di Tarakan, Balikpapan, dan Morotai—berlangsung sejak tahun 1944 hingga 1945 karena...',
+                'opsi_a'        => 'Seluruh tentara Jepang di Asia Pasifik menarik diri tanpa pertempuran',
+                'opsi_b'        => 'Serangan balasan pasukan Sekutu berhasil merebut kembali titik-titik strategis Jepang',
+                'opsi_c'        => 'Belanda berhasil melancarkan serangan besar-besaran dari Pulau Jawa',
+                'opsi_d'        => 'Pasokan senjata Jepang dialihkan sepenuhnya untuk membantu Jerman di Eropa',
+                'kunci_jawaban' => 'B',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'B',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Setelah mendengar berita menyerahnya Jepang kepada Sekutu pada 15 Agustus 1945, golongan muda mendesak Sukarno dan Hatta agar segera memproklamasikan kemerdekaan karena...',
+                'opsi_a'        => 'Jepang telah menjadwalkan pembacaan proklamasi pada tanggal 16 Agustus 1945',
+                'opsi_b'        => 'Golongan tua menolak rencana kemerdekaan Indonesia secara keseluruhan',
+                'opsi_c'        => 'Pasukan Sekutu sudah menduduki seluruh wilayah Jakarta sejak awal Agustus',
+                'opsi_d'        => 'Bangsa Indonesia harus segera merebut kesempatan dan menentukan nasibnya sendiri tanpa menunggu janji Jepang',
+                'kunci_jawaban' => 'D',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'B',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Pada 12 Agustus 1945 di Dalat (Vietnam), Jenderal Terauchi bertemu dengan Sukarno, Mohammad Hatta, dan Radjiman Wedyodiningrat untuk menyampaikan bahwa...',
+                'opsi_a'        => 'Jepang akan segera memberikan kemerdekaan kepada Indonesia sekaligus meminta bantuan dalam perang',
+                'opsi_b'        => 'PPKI resmi dibubarkan karena Jepang telah menyerah tanpa syarat kepada Sekutu',
+                'opsi_c'        => 'Pemerintahan Indonesia akan diserahkan langsung kepada Inggris dan Australia',
+                'opsi_d'        => 'Proklamasi kemerdekaan harus ditunda hingga akhir tahun 1946',
+                'kunci_jawaban' => 'A',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'C',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Setelah kembali dari Rengasdengklok, Sukarno dan Hatta menemui Mayor Jenderal Nishimura untuk menyampaikan rencana proklamasi kemerdekaan Indonesia. Sikap Nishimura pada pertemuan tersebut adalah...',
+                'opsi_a'        => 'Mendukung penuh dan menyediakan pasukan Jepang untuk mengamankan proklamasi',
+                'opsi_b'        => 'Menolak bertemu sama sekali dengan tokoh-tokoh pergerakan Indonesia',
+                'opsi_c'        => 'Tidak dapat membantu karena Jepang telah menyerah kepada Sekutu dan harus menjaga status quo',
+                'opsi_d'        => 'Menyerahkan kantor berita Domei secara resmi kepada golongan muda',
+                'kunci_jawaban' => 'C',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'C',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Lokasi pembacaan teks Proklamasi Kemerdekaan Indonesia pada 17 Agustus 1945 yang semula direncanakan di Lapangan Ikada akhirnya dipindahkan ke kediaman Sukarno di Jl. Pegangsaan Timur No. 56 karena...',
+                'opsi_a'        => 'Rumah Sukarno memiliki pemancar radio yang terhubung langsung ke luar negeri',
+                'opsi_b'        => 'Lapangan Ikada dijaga ketat oleh tentara Jepang sehingga berisiko memicu bentrokan',
+                'opsi_c'        => 'Seluruh anggota PPKI tidak mengetahui letak Lapangan Ikada di Jakarta',
+                'opsi_d'        => 'Laksamana Maeda melarang penggunaan lapangan terbuka untuk acara kenegaraan',
+                'kunci_jawaban' => 'B',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'D',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Berita Proklamasi Kemerdekaan Indonesia sempat disiarkan oleh radio di Surabaya dengan menggunakan bahasa Madura. Alasan utama dilakukannya hal tersebut adalah...',
+                'opsi_a'        => 'Seluruh penyiar radio di Surabaya tidak menguasai bahasa Indonesia',
+                'opsi_b'        => 'Pemerintah Jepang hanya mengizinkan siaran berbahasa daerah di Jawa Timur',
+                'opsi_c'        => 'Siaran bahasa Indonesia dilarang oleh Komite Nasional Indonesia Daerah',
+                'opsi_d'        => 'Untuk menghindari sensor dan pengawasan dari pihak Jepang',
+                'kunci_jawaban' => 'D',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'D',
+                'tipe_soal'     => 'utama',
+                'pertanyaan'    => 'Bentuk dukungan internasional terhadap Proklamasi Kemerdekaan Indonesia yang dilakukan di Australia pada tahun 1945 adalah...',
+                'opsi_a'        => 'Pelaut dan buruh pelabuhan Indonesia bersama buruh Australia melakukan aksi mogok kerja terhadap kapal-kapal Belanda',
+                'opsi_b'        => 'Pemerintah Australia mengirimkan pasukan tempur untuk mengusir tentara Jepang di Jakarta',
+                'opsi_c'        => 'Australia mencetak mata uang resmi pertama Republik Indonesia di Sydney',
+                'opsi_d'        => 'Seluruh kedutaan Belanda di Australia ditutup permanen atas perintah PBB',
+                'kunci_jawaban' => 'A',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'A',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Sejak Agustus 1942, arah Perang Asia Pasifik berubah dan Jepang mulai beralih ke strategi bertahan akibat...',
+                'opsi_a'        => 'Berakhirnya kerja sama militer antara Jepang dan Jerman di Asia Tenggara',
+                'opsi_b'        => 'Serangan balasan pasukan Sekutu (Amerika Serikat, Inggris, dan Australia) di Asia dan Pasifik',
+                'opsi_c'        => 'Terjadinya perjanjian damai antara Jepang dan Tiongkok pada awal 1942',
+                'opsi_d'        => 'Seluruh wilayah Indonesia berhasil direbut kembali oleh Belanda pada 1942',
+                'kunci_jawaban' => 'B',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'A',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Salah satu wilayah ladang minyak di Kalimantan yang berhasil direbut kembali oleh pasukan Australia bersama KNIL pada Juli 1945 hingga memaksa Jepang menyerah pada 21 Juli 1945 adalah...',
+                'opsi_a'        => 'Bukittinggi',
+                'opsi_b'        => 'Kalijati',
+                'opsi_c'        => 'Ambon',
+                'opsi_d'        => 'Balikpapan',
+                'kunci_jawaban' => 'D',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'B',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Perbedaan sikap antara golongan tua dan golongan muda menjelang Proklamasi Kemerdekaan 17 Agustus 1945 terutama terletak pada...',
+                'opsi_a'        => 'Strategi dan waktu pelaksanaan proklamasi—golongan muda mendesak segera, sedangkan golongan tua bersikap hati-hati',
+                'opsi_b'        => 'Tujuan akhir perjuangan—golongan tua ingin kembali bergabung dengan pemerintah Hindia Belanda',
+                'opsi_c'        => 'Pemilihan tokoh—golongan muda menolak Sukarno dan Hatta menjadi pemimpin bangsa',
+                'opsi_d'        => 'Bentuk negara—golongan muda menginginkan sistem kerajaan absolut di Pulau Jawa',
+                'kunci_jawaban' => 'A',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'B',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Setelah kembali dari pertemuan dengan Jenderal Terauchi di Dalat pada 14 Agustus 1945, Sukarno menyampaikan bahwa Indonesia akan merdeka sebelum jagung berbunga, yang bermakna...',
+                'opsi_a'        => 'Kemerdekaan Indonesia harus menunggu selesainya panen raya di Pulau Jawa',
+                'opsi_b'        => 'Proklamasi kemerdekaan baru akan dibahas setelah tahun 1946',
+                'opsi_c'        => 'Kemerdekaan Indonesia akan segera diproklamasikan dalam waktu sangat dekat',
+                'opsi_d'        => 'Indonesia akan tetap berada di bawah perlindungan militer Jepang selama lima tahun',
+                'kunci_jawaban' => 'C',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'C',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Atas usulan golongan muda saat perumusan di rumah Laksamana Maeda, naskah Proklamasi Kemerdekaan Indonesia akhirnya ditandatangani oleh...',
+                'opsi_a'        => 'Seluruh anggota PPKI dan perwakilan tentara Jepang',
+                'opsi_b'        => 'Sukarni dan Sayuti Melik sebagai wakil golongan muda',
+                'opsi_c'        => 'Laksamana Maeda bersama Mayor Jenderal Nishimura',
+                'opsi_d'        => 'Sukarno dan Mohammad Hatta atas nama bangsa Indonesia',
+                'kunci_jawaban' => 'D',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'C',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Dokumentasi foto peristiwa Proklamasi Kemerdekaan Indonesia pada 17 Agustus 1945 yang masih dapat kita saksikan hingga saat ini merupakan hasil karya...',
+                'opsi_a'        => 'Waidan B. Palenewen',
+                'opsi_b'        => 'Frans Mendur',
+                'opsi_c'        => 'Alex Mendur',
+                'opsi_d'        => 'Latief Hendraningrat',
+                'kunci_jawaban' => 'B',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+
+            // ================= SUBBAB D: SOAL REMEDIAL (2 SOAL) =================
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'D',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Berita Proklamasi Kemerdekaan Indonesia pertama kali disiarkan melalui kantor berita radio Domei oleh F. Wuz atas perintah...',
+                'opsi_a'        => 'Sri Sultan Hamengku Buwono IX',
+                'opsi_b'        => 'Ahmad Subarjo',
+                'opsi_c'        => 'Waidan B. Palenewen',
+                'opsi_d'        => 'Suhud',
+                'kunci_jawaban' => 'C',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+            [
+                'materi_id'     => $materiId,
+                'subbab'        => 'D',
+                'tipe_soal'     => 'remedial',
+                'pertanyaan'    => 'Salah satu wujud dukungan kerajaan lokal terhadap kemerdekaan Indonesia setelah proklamasi adalah keluarnya amanat pada 5 September 1945 dari...',
+                'opsi_a'        => 'Sri Sultan Hamengku Buwono IX dan Paku Alam VIII di Yogyakarta',
+                'opsi_b'        => 'Kesultanan Ternate dan Tidore di Maluku Utara',
+                'opsi_c'        => 'Kerajaan Gowa dan Tallo di Sulawesi Selatan',
+                'opsi_d'        => 'Kesultanan Aceh Darussalam di Sumatra Utara',
+                'kunci_jawaban' => 'A',
+                'created_at'    => $now,
+                'updated_at'    => $now,
+            ],
+        ];
+
+        DB::table('soals')->insert($soals);
+    }
+}

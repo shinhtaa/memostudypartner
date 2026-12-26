@@ -1,0 +1,25 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Soal extends Model
+{
+    protected $fillable = [
+        'materi_id',
+        'subbab',
+        'tipe_soal',
+        'pertanyaan',
+        'opsi_a',
+        'opsi_b',
+        'opsi_c',
+        'opsi_d',
+        'kunci_jawaban',
+    ];
+
+    public function materi()
+    {
+        return $this->belongsTo(Materi::class);
+    }
+}
